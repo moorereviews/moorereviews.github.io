@@ -1,4 +1,3 @@
 title: My Game Reviews
 description: Honest thoughts on the games I play.
-permalink: /reviews/:title/
-theme: minima
+timezone: America/New_York
